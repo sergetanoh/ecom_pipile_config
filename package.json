@@ -1,0 +1,18 @@
+{
+  "name": "bibliotheque-api",
+  "version": "1.0.0",
+  "description": "API simple de gestion de bibliothèque",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/**/*.js"
+  },
+  "keywords": ["bibliotheque", "express", "api"],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "uuid": "^11.0.5"
+  }
+}
